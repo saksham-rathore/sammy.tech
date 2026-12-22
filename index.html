@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Sammy's personal corner of the internet.">
+  <meta property="og:title" content="Sammy">
+  <meta property="og:image" content="/assets/portrait.png">
+  <title>Sammy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300&family=Roboto:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="time-location" aria-label="Current time in Jakarta"><span>Jakarta</span><span class="slash">/</span><time id="jakarta-time">--:--</time></div>
+      <div class="topbar-actions">
+        <button id="language-toggle" class="language-button" type="button" aria-label="Switch language to Indonesian" title="Switch language"><span aria-hidden="true">文</span><span id="language-label">EN</span><span class="chevron" aria-hidden="true">⌄</span></button>
+        <span class="divider" aria-hidden="true"></span>
+        <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch color theme"><span class="sun" aria-hidden="true">☼</span><span class="moon" aria-hidden="true">☾</span></button>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-top">
+          <div class="portrait-frame"><img src="/assets/portrait.png" alt="Black and white portrait of Sammy"></div>
+          <div class="hero-cta">
+            <p class="eyebrow" data-en="Making thoughtful things, pixel by pixel." data-id="Membuat hal-hal yang bermakna, piksel demi piksel.">Making thoughtful things, pixel by pixel.</p>
+          <div class="hero-actions">
+            <button id="theme-switch" class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch color theme"><span class="switch-track"><span class="switch-knob"></span></span></button>
+            <a class="message-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sammystackx%40gmail.com" target="_blank" rel="noopener noreferrer"><span data-en="Send message" data-id="Kirim pesan">Send message</span><span aria-hidden="true">↗</span></a>
+          </div>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <h1 id="hero-title">Sammy</h1>
+          <p class="hero-subtitle" data-en="Curious mind, building in code." data-id="Pikiran yang ingin tahu, berkarya lewat kode.">Curious mind, building in code.</p>
+          <p class="hero-description" data-en="I like clear ideas, careful details, and creating things that feel human." data-id="Saya menyukai ide yang jelas, detail yang cermat, dan karya yang terasa manusiawi.">I like clear ideas, careful details, and creating things that feel human.</p>
+        </div>
+      </section>
+      <section class="about" aria-labelledby="about-title">
+        <h2 id="about-title" data-en="About me" data-id="Tentang saya">About me</h2>
+        <p data-en="I'm Sammy. I enjoy learning on my own, exploring new ideas, and turning small observations into useful work. I believe the little things can make a lasting difference." data-id="Saya Sammy. Saya senang belajar secara mandiri, menjelajahi ide baru, dan mengubah pengamatan kecil menjadi karya yang berguna. Saya percaya hal-hal kecil bisa memberi dampak yang berarti.">I'm Sammy. I enjoy learning on my own, exploring new ideas, and turning small observations into useful work. I believe the little things can make a lasting difference.</p>
+      </section>
+    </main>
+    <footer class="footer"><span>© <span id="year"></span> Sammy</span><a href="https://x.com/sammy_stackx" target="_blank" rel="noopener noreferrer">X ↗</a></footer>
+  </div>
+</body>
+</html>
