@@ -3,51 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Sammy's personal corner of the internet.">
-  <meta property="og:title" content="Sammy">
-  <meta property="og:image" content="/assets/portrait.png">
-  <title>Sammy</title>
+  <meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="Sam Rathore is a software engineer building useful products, developer tools, and delightful details.">
+  <meta property="og:title" content="Sam Rathore — Software Engineer">
+  <meta property="og:description" content="Products, code, and a little curiosity.">
+  <meta property="og:image" content="assets/opengraph-image.png">
+  <title>Sam Rathore — Software Engineer</title>
+  <link rel="icon" type="image/png" href="assets/apple-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300&family=Roboto:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-shell">
-    <header class="topbar">
-      <div class="time-location" aria-label="Current time in Jakarta"><span>Jakarta</span><span class="slash">/</span><time id="jakarta-time">--:--</time></div>
-      <div class="topbar-actions">
-        <button id="language-toggle" class="language-button" type="button" aria-label="Switch language to Indonesian" title="Switch language"><span aria-hidden="true">文</span><span id="language-label">EN</span><span class="chevron" aria-hidden="true">⌄</span></button>
-        <span class="divider" aria-hidden="true"></span>
-        <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch color theme"><span class="sun" aria-hidden="true">☼</span><span class="moon" aria-hidden="true">☾</span></button>
-      </div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Sam Rathore, back to top">sam<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#activity">Activity</a></nav>
+      <div class="header-actions"><button class="play-button" id="play-button" type="button" aria-pressed="false" title="Toggle playful colors">✳ <span>Play</span></button><a class="header-contact" href="mailto:sammystackx@gmail.com">Contact ↗</a></div>
     </header>
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-top">
-          <div class="portrait-frame"><img src="/assets/portrait.png" alt="Black and white portrait of Sammy"></div>
-          <div class="hero-cta">
-            <p class="eyebrow" data-en="Making thoughtful things, pixel by pixel." data-id="Membuat hal-hal yang bermakna, piksel demi piksel.">Making thoughtful things, pixel by pixel.</p>
-          <div class="hero-actions">
-            <button id="theme-switch" class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch color theme"><span class="switch-track"><span class="switch-knob"></span></span></button>
-            <a class="message-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sammystackx%40gmail.com" target="_blank" rel="noopener noreferrer"><span data-en="Send message" data-id="Kirim pesan">Send message</span><span aria-hidden="true">↗</span></a>
-          </div>
-          </div>
-        </div>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <h1 id="hero-title">Sammy</h1>
-          <p class="hero-subtitle" data-en="Curious mind, building in code." data-id="Pikiran yang ingin tahu, berkarya lewat kode.">Curious mind, building in code.</p>
-          <p class="hero-description" data-en="I like clear ideas, careful details, and creating things that feel human." data-id="Saya menyukai ide yang jelas, detail yang cermat, dan karya yang terasa manusiawi.">I like clear ideas, careful details, and creating things that feel human.</p>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Software engineer · Bhopal, India</p>
+          <h1 id="hero-title">Sam <em>Rathore.</em></h1>
+          <p class="hero-role">Software engineer, building across the stack.</p>
+          <p class="hero-description">I turn ambitious ideas into useful software — from browser extensions and AI workspaces to privacy-friendly analytics. I like the details you can feel and the systems you can trust.</p>
+          <div class="hero-actions"><a class="text-link" href="mailto:sammystackx@gmail.com">Let's build something ↗</a><a class="text-link" href="https://github.com/saksham-rathore" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+        <div class="hero-art">
+          <div class="portrait-wrap"><img src="assets/portrait.png" alt="Sam Rathore" width="1451" height="1084" fetchpriority="high"></div>
+          <span class="orbit-sticker" aria-hidden="true">✳</span>
+        </div>
+        <a class="scroll-cue" href="#about">Scroll to know me <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading"><span class="section-index">01 / ABOUT ME</span><h2 id="about-title">A little <em>about me.</em></h2></div>
+        <div class="about-content">
+          <p class="about-lead">I'm a software engineer who enjoys building the <mark>whole thing</mark> — the useful idea, the thoughtful interface, and the systems underneath.</p>
+          <p>At Studio1HQ, I shipped a browser extension and its supporting app and API as the sole engineer. Outside work, I'm exploring AI coding tools, analytics, and open source. I've authored <strong>40+ merged pull requests</strong> across <strong>10+ projects</strong>, including Zed IDE, Sugar Labs, and OWASP.</p>
+          <div class="about-footnote"><span aria-hidden="true">✳</span><span>Studying Computer Science at Sage University, Bhopal · Class of 2028</span></div>
         </div>
       </section>
-      <section class="about" aria-labelledby="about-title">
-        <h2 id="about-title" data-en="About me" data-id="Tentang saya">About me</h2>
-        <p data-en="I'm Sammy. I enjoy learning on my own, exploring new ideas, and turning small observations into useful work. I believe the little things can make a lasting difference." data-id="Saya Sammy. Saya senang belajar secara mandiri, menjelajahi ide baru, dan mengubah pengamatan kecil menjadi karya yang berguna. Saya percaya hal-hal kecil bisa memberi dampak yang berarti.">I'm Sammy. I enjoy learning on my own, exploring new ideas, and turning small observations into useful work. I believe the little things can make a lasting difference.</p>
+
+      <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading"><span class="section-index">02 / EXPERIENCE</span><h2 id="experience-title">Where I've <em>made an impact.</em></h2></div>
+        <article class="experience-card">
+          <div class="experience-top"><div><span class="card-kicker">THE WORK</span><h3>Studio1HQ</h3><p>Software Engineer · Intern promoted to full-time</p></div><span class="date-pill">Jul — Oct 2026 · Remote</span></div>
+          <div class="experience-body"><div class="experience-mark" aria-hidden="true">S<span>1</span></div><div><p>Shipped <a href="https://assetsnip.com" target="_blank" rel="noopener noreferrer">AssetSnip ↗</a> end to end as the sole engineer: a Chrome and Firefox extension, Next.js app, and Express API. It extracts <strong>8 asset types</strong> and exports them to CSS, Tailwind, and React in one click.</p><p>Built three-tier subscription billing with server-enforced quotas, keeping plan limits secure across <strong>10–2,000 downloads per month</strong>.</p></div></div>
+        </article>
       </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><span class="section-index">03 / SELECTED PROJECTS</span><h2 id="projects-title">Things I've <em>built.</em></h2></div>
+        <div class="project-grid">
+          <article class="project-card project-featured"><div class="project-top"><span>01</span><span>AI CODING WORKSPACE</span></div><div class="project-visual visual-readcode" aria-hidden="true"><span class="visual-window"><span class="window-dots">● ● ●</span><span class="window-line short"></span><span class="window-line"></span><span class="window-line medium"></span><span class="window-cursor">▌</span></span><span class="visual-bubble">✳ your agent is working</span></div><div class="project-copy"><h3>ReadCode <span>/ SaaS</span></h3><p>An AI coding workspace with custom agents, isolated Git worktrees, diff review, checkpoints, and scheduled tasks. Work pauses safely at usage limits and resumes after the provider reset.</p><div class="tag-list"><span>Next.js</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span></div></div></article>
+          <article class="project-card"><div class="project-top"><span>02</span><span>WEB ANALYTICS</span></div><div class="project-visual visual-analytics" aria-hidden="true"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="chart-caption">VISITORS ↗</span><span class="chart-orbit">◌</span></div><div class="project-copy"><h3>TraceIteWell <span>/ SaaS</span></h3><p>Privacy-friendly analytics powered by a lightweight tracking beacon, secure domain ownership checks, and a pageview ingestion API.</p><div class="tag-list"><span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span></div></div></article>
+          <article class="project-card"><div class="project-top"><span>03</span><span>BROWSER EXTENSION</span></div><div class="project-visual visual-assetsnip" aria-hidden="true"><div class="asset-swatch swatch-one"></div><div class="asset-swatch swatch-two"></div><div class="asset-swatch swatch-three"></div><span class="asset-label">SNIP → SHIP ↗</span></div><div class="project-copy"><h3>AssetSnip <a href="https://assetsnip.com" target="_blank" rel="noopener noreferrer" aria-label="Visit AssetSnip">↗</a></h3><p>Grab colors, fonts, assets, and more from any site, then export in one click. Built across the extension, web app, API, and billing stack.</p><div class="tag-list"><span>Browser APIs</span><span>Next.js</span><span>Express</span></div></div></article>
+        </div>
+      </section>
+
+      <section class="section activity-section" id="activity" aria-labelledby="activity-title">
+        <div class="section-heading"><span class="section-index">04 / OPEN SOURCE</span><h2 id="activity-title">Always <em>building.</em></h2></div>
+        <div class="activity-panel"><div class="activity-intro"><div><span class="card-kicker">GITHUB ACTIVITY</span><p>Small commits. Big curiosity.</p></div><a href="https://github.com/saksham-rathore" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a></div><div class="graph-scroll"><div id="contribution-graph" class="contribution-graph" role="img" aria-label="GitHub contribution activity loading"></div></div><div class="graph-footer"><span id="contribution-summary">Loading live activity…</span><span class="graph-legend">Less <i class="level-0"></i><i class="level-1"></i><i class="level-2"></i><i class="level-3"></i><i class="level-4"></i> More</span></div></div>
+        <p class="activity-note">Beyond the graph: <strong>40+ merged PRs</strong> across <strong>10+ open source projects</strong>.</p>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title"><span class="section-index">05 / CONNECT WITH ME</span><div class="contact-grid"><div><h2 id="contact-title">Have an idea?<br><em>Let's make it real.</em></h2><p>I'm always up for a thoughtful project, an open source collaboration, or a good conversation about building for the web.</p><a class="button button-light" href="mailto:sammystackx@gmail.com">Say hello <span aria-hidden="true">↗</span></a></div><div class="contact-links"><a href="mailto:sammystackx@gmail.com"><span>Email</span><span>↗</span></a><a href="https://www.linkedin.com/in/sammy-stacx/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>↗</span></a><a href="https://github.com/saksham-rathore" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>↗</span></a></div></div><span class="contact-spark" aria-hidden="true">✳</span></section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title"><div class="section-heading"><span class="section-index">06 / MY TOOLBOX</span><h2 id="skills-title">Skills & <em>tools.</em></h2></div><div class="skill-groups"><div class="skill-group"><h3>Frontend</h3><p>React · Next.js · TypeScript · JavaScript · Tailwind CSS · Zustand · Browser Extensions</p></div><div class="skill-group"><h3>Backend & data</h3><p>Node.js · FastAPI · Express · REST · GraphQL · WebSockets · PostgreSQL · MongoDB · Redis · Prisma</p></div><div class="skill-group"><h3>AI & infrastructure</h3><p>RAG · LangChain · Agent Workflows · Docker · GitHub Actions · Cloudflare Workers · Vercel · Git</p></div></div></section>
     </main>
-    <footer class="footer"><span>© <span id="year"></span> Sammy</span><a href="https://x.com/sammy_stackx" target="_blank" rel="noopener noreferrer">X ↗</a></footer>
+    <footer class="site-footer"><a class="wordmark" href="#top" aria-label="Back to top">sam<span>.</span></a><span>Made with curiosity in Bhopal, India.</span><a href="#top">Back to top ↑</a><span>© <span id="year"></span> Sam Rathore</span></footer>
   </div>
 </body>
 </html>
